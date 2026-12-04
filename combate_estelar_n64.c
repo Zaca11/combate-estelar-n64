@@ -1,16 +1,4 @@
 /*
- * COMBATE ESTELAR 64 - Versão Texturizada e Iluminada para Nintendo 64
- * ...
- */
-
-#include <libdragon.h>
-#include <GL/gl.h>
-#include <GL/glu.h>
-#include <GL/gl_integration.h>
-#include <math.h>
-#include <stdlib.h>
-#include <stdbool.h>
-/*
 
 COMBATE ESTELAR 64 - Versão Texturizada e Iluminada para Nintendo 64
 
@@ -834,5 +822,6 @@ while (1) {
 }
 
 return 0;
+
 
 }
